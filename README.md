@@ -1,5 +1,7 @@
 # Lei nº 13.019, de 2014 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 13.019, de 31 de julho de 2014 (estabelece o regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil, em regime de mútua cooperação — MROSC) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-13019-2014-MROSC/
